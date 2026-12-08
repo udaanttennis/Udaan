@@ -121,6 +121,14 @@
     grid-column: 1 / -1;
     height: 220px;
   }
+
+  .seo-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faq-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* Desktop (1024px+) */
@@ -218,6 +226,10 @@
   .footer-map-card {
     grid-column: auto;
     height: 150px;
+  }
+
+  .seo-cards-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

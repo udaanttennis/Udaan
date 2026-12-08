@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+# TODO: Replace https://REPLACE-WITH-YOUR-DOMAIN.com with your actual live deployed domain
+Sitemap: https://REPLACE-WITH-YOUR-DOMAIN.com/sitemap.xml

@@ -42,9 +42,11 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 
 ## 3. Open / Pending Items
 
-- **Training Programs Content:** Detailed program descriptions/batches to be provided later by the owner (extensible placeholder page live at `Source/programs.html`).
-- **Facilities Content:** Detailed facilities list/photos to be provided later by the owner (extensible placeholder page live at `Source/facilities.html`).
+- **Training Programs Content:** Detailed program descriptions/batches to be provided later by the owner (SEO-friendly page live at `Source/training-programs/index.html`).
+- **Facilities Content:** Detailed facilities list/photos to be provided later by the owner (SEO-friendly page live at `Source/facilities/index.html`).
+- **Deployed Domain URL:** Live domain not yet configured; replace `https://REPLACE-WITH-YOUR-DOMAIN.com` in HTML canonicals/OG/JSON-LD, `Source/sitemap.xml`, and `Source/robots.txt` before GSC submission.
 - **Web3Forms Access Key:** Web3Forms integration is implemented in `Source/js/trial-booking.js`; owner needs to replace `YOUR_WEB3FORMS_ACCESS_KEY` with a free key from `web3forms.com` (linked to `udaan.ttennis@gmail.com`) to activate automatic email delivery.
+- **Social Profiles (`sameAs`):** Pending genuine social media URLs (not invented in JSON-LD).
 - **Visual QA in Browser:** Optional live preview & interactive verification in browser when user is ready.
 
 ---
@@ -61,3 +63,4 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 | **2026-12-08** | Built complete Mobile-First static homepage (`index.html`), `programs.html` & `facilities.html` placeholders, CSS (`variables.css`, `main.css`, `responsive.css`), JS (`i18n.js`, `trial-booking.js`, `main.js`), and SEO files (`robots.txt`, `sitemap.xml`) in `Source/`. | `Source/*`, `project-context.md` |
 | **2026-12-08** | Implemented Web3Forms automatic email relay with `botcheck` honeypot, loading state, bilingual confirmation/fallback messages, and WhatsApp/`mailto:` backup in `trial-booking.js`, `index.html`, and `i18n.js`. | `Source/index.html`, `Source/js/trial-booking.js`, `Source/js/i18n.js`, `Source/css/main.css`, `project-context.md` |
 | **2026-12-08** | Replaced club email `Solanki1anil@gmail.com` with `udaan.ttennis@gmail.com` across `Source/`, `.agents/Skills/`, `AGENTS.md`, and `project-context.md`. | `Source/*`, `.agents/Skills/*`, `AGENTS.md`, `project-context.md` |
+| **2026-12-08** | Implemented full Local & Technical SEO strategy: On-Page H1/H2/FAQ sections, `/training-programs/`, `/facilities/`, `/about/`, `/contact/` pages, SportsActivityLocation/Organization/WebSite/BreadcrumbList/FAQPage JSON-LD, Open Graph/Twitter/favicon, `sitemap.xml`, `robots.txt`, and `Documents/SEO-Strategy-and-Checklists.md`. | `Source/*`, `Documents/SEO-Strategy-and-Checklists.md`, `technical-specification.md`, `project-context.md` |

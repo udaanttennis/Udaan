@@ -52,19 +52,23 @@ All application source code and web assets must live strictly inside `d:\MYProje
 
 ```text
 Source/
-├── index.html                  # Primary landing page (Home, About, Get in Touch, Map)
-├── programs.html               # Optional multi-page view (or #programs section in index.html)
-├── facilities.html             # Optional multi-page view (or #facilities section in index.html)
+├── index.html                  # Primary landing page (Home, About, Local SEO, FAQ, Contact, Map)
+├── training-programs/
+│   └── index.html              # SEO-friendly /training-programs/ page
+├── facilities/
+│   └── index.html              # SEO-friendly /facilities/ page
+├── about/
+│   └── index.html              # SEO-friendly /about/ page
+├── contact/
+│   └── index.html              # SEO-friendly /contact/ page with embedded Google Map
 ├── css/
 │   ├── variables.css           # Brand colors, fonts, spacing, shadows
 │   ├── main.css                # Mobile-first base styles (320px+): header, hero, cards, footer, modal
 │   └── responsive.css          # Progressive min-width breakpoints (600px, 768px, 1024px, 1280px)
 ├── js/
-│   ├── vendor/
-│   │   └── jquery-3.7.1.min.js # Local fallback if CDN fails
 │   ├── i18n.js                 # English ("en") & Hindi ("hi") translation dictionary & switcher
-│   ├── trial-booking.js        # Modal control, client-side validation, WhatsApp/AJAX submit
-│   └── main.js                 # Navigation active states, mobile drawer, map expand modal, smooth scroll
+│   ├── trial-booking.js        # Modal control, validation, Web3Forms AJAX, WhatsApp/mailto fallback
+│   └── main.js                 # Mobile drawer, map expand modal, module initialization
 ├── assets/
 │   ├── images/
 │   │   ├── logo-udaan.png      # Full club header logo lockup
@@ -74,12 +78,13 @@ Source/
 │   │   ├── about-tt-table.png  # About section table, net & ball photo
 │   │   └── player-watermark.png # Get-in-Touch background silhouette
 │   └── icons/
+│       ├── favicon.svg         # Brand SVG favicon
 │       ├── icon-coaching.png   # Professional Coaching icon
 │       ├── icon-skill.png      # Skill Development icon
 │       ├── icon-tournament.png # Tournament Preparation icon
 │       ├── icon-age-groups.png # All Age Groups icon
 │       └── icon-safe-env.png   # Safe & Friendly Environment icon
-└── robots.txt / sitemap.xml    # Static SEO files
+└── robots.txt / sitemap.xml    # Static SEO files (using REPLACE-WITH-YOUR-DOMAIN placeholder)
 ```
 
 *(Note: Whether `Training Programs` and `Facilities` are separate HTML files or single-page sections inside `index.html`, keeping shared header/footer markup consistent or keeping a single-page layout avoids HTML duplication in a framework-free setup.)*

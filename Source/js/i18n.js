@@ -12,9 +12,11 @@
       nav_home: "Home",
       nav_programs: "Training Programs",
       nav_facilities: "Facilities",
+      nav_about: "About Us",
       nav_contact: "Contact",
 
       hero_welcome: "WELCOME TO",
+      hero_seo_prefix: "Table Tennis Academy in Sehore –",
       hero_title_sub: "Table Tennis Club",
       hero_tag_1: "Train",
       hero_tag_2: "Improve",
@@ -23,35 +25,78 @@
       hero_subtitle:
         "A dedicated Table Tennis Academy for budding and competitive players.",
       cta_book_trial: "Book Free Trial",
+      cta_whatsapp_enquiry: "Enquire on WhatsApp",
+      cta_call_now: "Call +91 7879469811",
 
-      about_heading: "About the Academy",
+      about_heading: "About उड़ान Table Tennis Club",
       about_desc:
-        "Udaan Table Tennis Club is a professionally managed academy committed to developing table tennis skills at all levels. We provide structured coaching, modern training facilities, and a supportive environment for beginners, school players and aspiring competitive athletes.",
+        "Udaan Table Tennis Club is a professionally managed academy in Sehore, Madhya Pradesh committed to developing table tennis skills at all levels. We provide structured coaching, modern training facilities, and a supportive environment for beginners, school players and aspiring competitive athletes.",
       card_coaching: "Professional Coaching",
       card_skill: "Skill Development",
       card_tournament: "Tournament Preparation",
       card_age: "All Age Groups",
       card_safe: "Safe & Friendly Environment",
 
-      contact_heading: "Get in Touch",
+      local_coaching_heading: "Table Tennis Coaching in Sehore",
+      local_coaching_intro:
+        "Looking for structured table tennis coaching or table tennis classes in Sehore? Located at Anjani Dham Phase-1, Sherpur, Sehore, उड़ान Table Tennis Club welcomes players from across Sehore city and nearby areas for weekend coaching sessions every Saturday and Sunday from 11:00 AM to 7:00 PM.",
+      programs_heading: "Table Tennis Training Programs",
+      prog_beginner_title: "Table Tennis Coaching for Beginners",
+      prog_beginner_desc:
+        "Structured guidance covering grip, footwork, basic strokes, and rally consistency in a supportive environment. Contact us or book a free weekend trial to join an upcoming beginner session.",
+      prog_kids_title: "Table Tennis Classes for Kids",
+      prog_kids_desc:
+        "Dedicated training focused on school players and young learners across age groups, building hand-eye coordination, discipline, and confidence in a safe and friendly environment.",
+      prog_comp_title: "Tournament Preparation",
+      prog_comp_desc:
+        "Focused skill development and match practice for aspiring competitive athletes preparing for school, district, and higher-level competitions.",
+      link_explore_programs: "Explore Training Programs →",
+      link_explore_facilities: "View Club Facilities →",
+      link_about_club: "Learn More About the Academy →",
+
+      why_heading: "Why Choose उड़ान Table Tennis Club?",
+      why_intro:
+        "We combine structured coaching with a safe, motivating indoor training space in Sehore so players of all age groups can steadily improve their game.",
+
+      contact_heading: "Contact Table Tennis Academy in Sehore",
       label_mobile: "Mobile:",
       label_email: "Email:",
       label_address: "Address:",
       label_timings: "Timings:",
       val_address_short:
-        "Anjani Dham Phase-1, Sherpur, Sehore, MP (466001)",
+        "Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001",
       val_timings: "Saturday & Sunday, 11:00 AM – 7:00 PM",
       trial_prompt_line1: "Start your table tennis journey today!",
       trial_prompt_line2:
         "Book a free trial session and experience our training environment.",
       trial_hours_badge: "Weekend Trial Slots: Sat & Sun, 11:00 AM – 7:00 PM",
 
-      footer_club_name: "Udaan Table Tennis Club",
+      faq_heading: "Frequently Asked Questions",
+      faq_q1: "Where can I learn table tennis in Sehore?",
+      faq_a1:
+        "You can learn table tennis at उड़ान Table Tennis Club, located at Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001. Weekend sessions run every Saturday and Sunday from 11:00 AM to 7:00 PM.",
+      faq_q2: "Does उड़ान Table Tennis Club provide beginner training?",
+      faq_a2:
+        "Yes. We provide structured coaching for beginners as well as school players and aspiring competitive athletes. You can book a free trial session to get started.",
+      faq_q3: "How can I enquire about table tennis coaching?",
+      faq_a3:
+        "You can enquire by calling or messaging +91 7879469811 on WhatsApp, emailing udaan.ttennis@gmail.com, or submitting the Book Free Trial form on this portal.",
+      faq_q4: "Is table tennis training available for children?",
+      faq_a4:
+        "Yes, our academy welcomes all age groups, including school players and children, in a safe and friendly training environment.",
+      faq_q5: "Where is उड़ान Table Tennis Club located?",
+      faq_a5:
+        "The club is located at Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001. You can use the Google Map in the footer or Contact page for exact directions.",
+      faq_q6: "How can I contact the academy?",
+      faq_a6:
+        "Call or WhatsApp +91 7879469811, email udaan.ttennis@gmail.com, or visit us on Saturday or Sunday between 11:00 AM and 7:00 PM.",
+
+      footer_club_name: "उड़ान Table Tennis Club",
       footer_address:
         "Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001",
       footer_timings: "Open: Saturday & Sunday, 11:00 AM – 7:00 PM",
       footer_copyright:
-        "© 2026 Udaan Table Tennis Club, Sehore. All rights reserved.",
+        "© 2026 उड़ान Table Tennis Club, Sehore. All rights reserved.",
       map_expand_label: "Expand Google Map",
       map_modal_title: "Club Location — Anjani Dham Phase-1, Sherpur, Sehore",
       map_directions_btn: "Open in Google Maps (Directions)",
@@ -110,14 +155,16 @@
       btn_send_email: "Send via Email",
       btn_close: "Close",
 
-      programs_badge: "Coming Soon",
-      programs_title: "Training Programs",
+      programs_badge: "Training Overview",
+      programs_page_h1: "Table Tennis Training Programs in Sehore",
       programs_desc:
-        "Detailed training curriculum, batch schedules, and coaching tiers will be published here shortly. Meanwhile, visit us on Saturday or Sunday (11:00 AM – 7:00 PM) or book a free trial session.",
-      facilities_badge: "Coming Soon",
-      facilities_title: "Club Facilities",
+        "Our coaching covers beginners, school players, and aspiring competitive athletes during weekend sessions (Saturday & Sunday, 11:00 AM – 7:00 PM). Detailed batch timings and curriculum details are shared directly upon enquiry.",
+      facilities_badge: "Academy Environment",
+      facilities_page_h1: "Indoor Table Tennis Facilities in Sehore",
       facilities_desc:
-        "Complete information on our tables, playing arena, lighting, and equipment will be updated soon. Book a free weekend trial to experience the training floor in person.",
+        "उड़ान Table Tennis Club offers modern training facilities in a safe and friendly indoor environment at Anjani Dham Phase-1, Sherpur, Sehore. Detailed equipment and hall specifications will be updated soon—book a free trial to visit in person.",
+      about_page_h1: "About उड़ान Table Tennis Club, Sehore",
+      contact_page_h1: "Contact उड़ान Table Tennis Club in Sehore",
       btn_back_home: "Back to Home"
     },
 
@@ -125,9 +172,11 @@
       nav_home: "होम",
       nav_programs: "प्रशिक्षण कार्यक्रम",
       nav_facilities: "सुविधाएं",
+      nav_about: "हमारे बारे में",
       nav_contact: "संपर्क करें",
 
       hero_welcome: "आपका स्वागत है",
+      hero_seo_prefix: "टेबल टेनिस अकादमी सीहोर –",
       hero_title_sub: "टेबल टेनिस क्लब",
       hero_tag_1: "प्रशिक्षण",
       hero_tag_2: "सुधार",
@@ -136,29 +185,72 @@
       hero_subtitle:
         "उभरते और प्रतिस्पर्धी खिलाड़ियों के लिए एक समर्पित टेबल टेनिस अकादमी।",
       cta_book_trial: "निःशुल्क ट्रायल बुक करें",
+      cta_whatsapp_enquiry: "व्हाट्सएप पर पूछताछ करें",
+      cta_call_now: "कॉल करें +91 7879469811",
 
-      about_heading: "अकादमी के बारे में",
+      about_heading: "उड़ान टेबल टेनिस क्लब के बारे में",
       about_desc:
-        "उड़ान टेबल टेनिस क्लब एक पेशेवर रूप से संचालित अकादमी है, जो हर स्तर के खिलाड़ियों के कौशल को निखारने के लिए प्रतिबद्ध है। हम शुरुआती, स्कूली खिलाड़ियों और उभरते प्रतिस्पर्धी एथलीटों के लिए व्यवस्थित कोचिंग, आधुनिक प्रशिक्षण सुविधाएं और सहयोगी वातावरण प्रदान करते हैं।",
+        "उड़ान टेबल टेनिस क्लब सीहोर, मध्य प्रदेश में एक पेशेवर रूप से संचालित अकादमी है, जो हर स्तर के खिलाड़ियों के कौशल को निखारने के लिए प्रतिबद्ध है। हम शुरुआती, स्कूली खिलाड़ियों और उभरते प्रतिस्पर्धी एथलीटों के लिए व्यवस्थित कोचिंग, आधुनिक प्रशिक्षण सुविधाएं और सहयोगी वातावरण प्रदान करते हैं।",
       card_coaching: "पेशेवर कोचिंग",
       card_skill: "कौशल विकास",
       card_tournament: "टूर्नामेंट की तैयारी",
       card_age: "सभी आयु वर्ग",
       card_safe: "सुरक्षित एवं मित्रवत माहौल",
 
-      contact_heading: "संपर्क करें",
+      local_coaching_heading: "सीहोर में टेबल टेनिस कोचिंग",
+      local_coaching_intro:
+        "क्या आप सीहोर में व्यवस्थित टेबल टेनिस कोचिंग या क्लास खोज रहे हैं? अंजनी धाम फेज-1, शेरपुर, सीहोर में स्थित उड़ान टेबल टेनिस क्लब में हर शनिवार और रविवार सुबह 11:00 बजे से शाम 7:00 बजे तक प्रशिक्षण सत्र आयोजित किए जाते हैं।",
+      programs_heading: "टेबल टेनिस प्रशिक्षण कार्यक्रम",
+      prog_beginner_title: "शुरुआती खिलाड़ियों के लिए कोचिंग",
+      prog_beginner_desc:
+        "ग्रिप, फुटवर्क, बेसिक स्ट्रोक्स और रैली नियंत्रण का व्यवस्थित अभ्यास। आने वाले बैच से जुड़ने के लिए निःशुल्क वीकेंड ट्रायल बुक करें।",
+      prog_kids_title: "बच्चों के लिए टेबल टेनिस प्रशिक्षण",
+      prog_kids_desc:
+        "स्कूली छात्रों और बच्चों के लिए सुरक्षित व मित्रवत माहौल में प्रशिक्षण, जिससे फोकस, फिटनेस और आत्मविश्वास बढ़ता है।",
+      prog_comp_title: "टूर्नामेंट की तैयारी",
+      prog_comp_desc:
+        "स्कूल, जिला और उच्च स्तरीय प्रतियोगिताओं की तैयारी करने वाले प्रतिस्पर्धी खिलाड़ियों के लिए विशेष कौशल विकास।",
+      link_explore_programs: "प्रशिक्षण कार्यक्रम देखें →",
+      link_explore_facilities: "क्लब सुविधाएं देखें →",
+      link_about_club: "अकादमी के बारे में अधिक जानें →",
+
+      why_heading: "उड़ान टेबल टेनिस क्लब क्यों चुनें?",
+      why_intro:
+        "सीहोर में सुरक्षित और उत्साहवर्धक इनडोर वातावरण के साथ व्यवस्थित कोचिंग, ताकि हर आयु वर्ग के खिलाड़ी लगातार आगे बढ़ सकें।",
+
+      contact_heading: "सीहोर में टेबल टेनिस अकादमी से संपर्क करें",
       label_mobile: "मोबाइल:",
       label_email: "ईमेल:",
       label_address: "पता:",
       label_timings: "समय:",
       val_address_short:
-        "अंजनी धाम फेज-1, शेरपुर, सीहोर, मध्य प्रदेश (466001)",
+        "अंजनी धाम फेज-1, शेरपुर, सीहोर, मध्य प्रदेश – 466001",
       val_timings: "शनिवार और रविवार, सुबह 11:00 से शाम 7:00 बजे तक",
       trial_prompt_line1: "आज ही अपनी टेबल टेनिस यात्रा शुरू करें!",
       trial_prompt_line2:
         "निःशुल्क ट्रायल सत्र बुक करें और हमारे प्रशिक्षण माहौल का अनुभव करें।",
       trial_hours_badge:
         "वीकेंड ट्रायल स्लॉट: शनिवार एवं रविवार, सुबह 11:00 – शाम 7:00",
+
+      faq_heading: "अक्सर पूछे जाने वाले प्रश्न (FAQ)",
+      faq_q1: "सीहोर में टेबल टेनिस कहाँ सीख सकते हैं?",
+      faq_a1:
+        "आप अंजनी धाम फेज-1, शेरपुर, सीहोर (मध्य प्रदेश – 466001) स्थित उड़ान टेबल टेनिस क्लब में शनिवार और रविवार सुबह 11:00 से शाम 7:00 बजे तक सीख सकते हैं।",
+      faq_q2: "क्या उड़ान टेबल टेनिस क्लब शुरुआती प्रशिक्षण देता है?",
+      faq_a2:
+        "हाँ, यहाँ शुरुआती खिलाड़ियों, स्कूली छात्रों और प्रतिस्पर्धी खिलाड़ियों सभी के लिए व्यवस्थित कोचिंग उपलब्ध है।",
+      faq_q3: "टेबल टेनिस कोचिंग के बारे में पूछताछ कैसे करें?",
+      faq_a3:
+        "आप +91 7879469811 पर कॉल/व्हाट्सएप करके, udaan.ttennis@gmail.com पर ईमेल भेजकर या इस वेबसाइट से निःशुल्क ट्रायल बुक करके संपर्क कर सकते हैं।",
+      faq_q4: "क्या बच्चों के लिए टेबल टेनिस प्रशिक्षण उपलब्ध है?",
+      faq_a4:
+        "हाँ, अकादमी में सभी आयु वर्ग के बच्चों और स्कूली खिलाड़ियों के लिए सुरक्षित व मित्रवत माहौल में प्रशिक्षण उपलब्ध है।",
+      faq_q5: "उड़ान टेबल टेनिस क्लब कहाँ स्थित है?",
+      faq_a5:
+        "क्लब का पता अंजनी धाम फेज-1, शेरपुर, सीहोर, मध्य प्रदेश – 466001 है। सटीक लोकेशन के लिए नीचे दिए गूगल मैप का उपयोग करें।",
+      faq_q6: "अकादमी से संपर्क कैसे करें?",
+      faq_a6:
+        "संपर्क के लिए +91 7879469811 पर कॉल/व्हाट्सएप करें, udaan.ttennis@gmail.com पर ईमेल करें, या शनिवार-रविवार को 11 AM से 7 PM के बीच क्लब आएं।",
 
       footer_club_name: "उड़ान टेबल टेनिस क्लब",
       footer_address:
@@ -224,14 +316,16 @@
       btn_send_email: "ईमेल से भेजें",
       btn_close: "बंद करें",
 
-      programs_badge: "जल्द आ रहा है",
-      programs_title: "प्रशिक्षण कार्यक्रम",
+      programs_badge: "प्रशिक्षण विवरण",
+      programs_page_h1: "सीहोर में टेबल टेनिस प्रशिक्षण कार्यक्रम",
       programs_desc:
-        "प्रशिक्षण पाठ्यक्रम, बैच समय और कोचिंग विवरण जल्द ही यहाँ उपलब्ध होंगे। तब तक आप शनिवार या रविवार (सुबह 11:00 – शाम 7:00) को क्लब आ सकते हैं या निःशुल्क ट्रायल बुक कर सकते हैं।",
-      facilities_badge: "जल्द आ रहा है",
-      facilities_title: "क्लब सुविधाएं",
+        "हमारी कोचिंग में शुरुआती, स्कूली खिलाड़ी और प्रतिस्पर्धी एथलीट शनिवार और रविवार (सुबह 11:00 – शाम 7:00) को प्रशिक्षण प्राप्त कर सकते हैं। विस्तृत बैच जानकारी पूछताछ पर साझा की जाती है।",
+      facilities_badge: "अकादमी वातावरण",
+      facilities_page_h1: "सीहोर में इनडोर टेबल टेनिस सुविधाएं",
       facilities_desc:
-        "हमारे टेबल्स, प्लेइंग एरिना, लाइटिंग और उपकरणों की पूरी जानकारी जल्द ही अपडेट की जाएगी। प्रशिक्षण हॉल का अनुभव लेने के लिए निःशुल्क वीकेंड ट्रायल बुक करें।",
+        "अंजनी धाम फेज-1, शेरपुर, सीहोर में उड़ान टेबल टेनिस क्लब सुरक्षित व मित्रवत इनडोर माहौल में आधुनिक प्रशिक्षण सुविधाएं प्रदान करता है।",
+      about_page_h1: "उड़ान टेबल टेनिस क्लब, सीहोर के बारे में",
+      contact_page_h1: "सीहोर में उड़ान टेबल टेनिस क्लब से संपर्क करें",
       btn_back_home: "होम पेज पर वापस जाएं"
     }
   };

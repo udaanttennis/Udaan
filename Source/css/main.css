@@ -1039,6 +1039,197 @@ textarea {
   font-weight: 700;
 }
 
+/* SEO Prefix inside Hero H1 preserving visual hierarchy */
+.hero-title__seo-prefix {
+  display: block;
+  font-size: clamp(13px, 2.8vw, 15px);
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--orange-end);
+  margin-bottom: 4px;
+}
+
+/* ==========================================================================
+   Local SEO Sections: Coaching Overview, Programs Cards, Why Choose & FAQ
+   ========================================================================== */
+.seo-section {
+  padding: 36px 0;
+  background: var(--white);
+}
+
+.seo-section--tinted {
+  background: var(--surface-ice);
+}
+
+.seo-intro {
+  max-width: 820px;
+  margin: 0 0 22px;
+  color: var(--text-body);
+}
+
+.seo-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.seo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 18px;
+  background: var(--white);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.seo-section--tinted .seo-card {
+  background: var(--white);
+}
+
+.seo-section:not(.seo-section--tinted) .seo-card {
+  background: var(--surface-card);
+}
+
+.seo-card__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.seo-card__text {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  color: var(--text-body);
+}
+
+.seo-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--orange-end);
+}
+
+.seo-card__link:hover {
+  text-decoration: underline;
+}
+
+.section-cta-row {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* FAQ Cards */
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.faq-item {
+  padding: 16px 18px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+}
+
+.faq-item__q {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.faq-item__a {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--text-body);
+}
+
+/* Contact WhatsApp Action Pill */
+.contact-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: #15803d;
+  color: var(--white);
+  font-size: 14.5px;
+  font-weight: 600;
+  transition: filter var(--ease-fast), transform var(--ease-fast);
+}
+
+.btn-whatsapp:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* Breadcrumb & Footer Internal Links */
+.breadcrumb {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.breadcrumb ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.breadcrumb a {
+  color: var(--navy-primary);
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13.5px;
+  font-weight: 500;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a:hover {
+  color: var(--orange-start);
+  text-decoration: underline;
+}
+
 /* Smooth fade during language switch */
 .is-lang-switching [data-i18n] {
   opacity: 0.75;
