@@ -42,7 +42,7 @@ Always use these verified details rather than any conflicting text in the mockup
 
 - **Club Name:** उड़ान Table Tennis Club / Udaan Table Tennis Club
 - **Mobile / WhatsApp:** `7879469811` (`+917879469811`)
-- **Email:** `Solanki1anil@gmail.com`
+- **Email:** `udaan.ttennis@gmail.com`
 - **Address:** `Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh (PIN 466001)` *(Do NOT use `"Face-1"` from the mockup image)*
 - **Google Map Coordinates:** `23.196911173094072, 77.1057932054133`
 - **Club Timings & Trial Slots:** `Saturday and Sunday, 11:00 AM to 7:00 PM`

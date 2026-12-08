@@ -90,10 +90,10 @@ The portal conveys an **energetic, trustworthy, modern Indian sports academy** a
 ### Section 4: Get in Touch & Book Free Trial Band
 - **Background:** Soft off-white/ice-blue wash (`linear-gradient(180deg, #FFFFFF 0%, #F4F8FD 100%)`) with subtle player silhouette watermark (`player-watermark.png`, hidden or subtly faded behind content on small screens so text stays legible).
 - **Mobile Default (`< 768px`):**
-  - Single-column stack (`gap: 24px`): `"Get in Touch"` contact rows (full-width tap targets for `tel:+917879469811`, `mailto:Solanki1anil@gmail.com`, Google Maps address link, and weekend timings) separated by a `1px` **horizontal** divider, followed by a full-width centered **`Book Free Trial`** CTA button (`min-height: 50px`) and helper text.
+  - Single-column stack (`gap: 24px`): `"Get in Touch"` contact rows (full-width tap targets for `tel:+917879469811`, `mailto:udaan.ttennis@gmail.com`, Google Maps address link, and weekend timings) separated by a `1px` **horizontal** divider, followed by a full-width centered **`Book Free Trial`** CTA button (`min-height: 50px`) and helper text.
 - **Desktop (`>= 768px` / `>= 1024px`):**
   - 2-column split separated by a centered **vertical** divider (`1px solid #CFD9E6`):
-    - **Left Column (`Get in Touch`):** Heading + short orange underline accent + 4 stacked contact rows (`Mobile: 7879469811`, `Email: Solanki1anil@gmail.com`, `Address: Anjani Dham Phase-1, Sherpur, Sehore, MP (466001)`, `Timings: Saturday & Sunday, 11:00 AM – 7:00 PM`).
+    - **Left Column (`Get in Touch`):** Heading + short orange underline accent + 4 stacked contact rows (`Mobile: 7879469811`, `Email: udaan.ttennis@gmail.com`, `Address: Anjani Dham Phase-1, Sherpur, Sehore, MP (466001)`, `Timings: Saturday & Sunday, 11:00 AM – 7:00 PM`).
     - **Right Column (Trial CTA):** Centered rounded orange CTA button (`Calendar icon + Book Free Trial`) + 2-line encouraging text.
 
 ### Section 5: Curved Footer & Google Map

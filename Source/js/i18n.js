@@ -97,7 +97,7 @@
         "Please tap below to send your booking details directly to Coach on WhatsApp or Email.",
       success_emailed_title: "Free Trial Booked & Emailed!",
       success_emailed_subtitle:
-        "Your booking details have been emailed directly to Coach (Solanki1anil@gmail.com). You can also send a quick message on WhatsApp below.",
+        "Your booking details have been emailed directly to Coach (udaan.ttennis@gmail.com). You can also send a quick message on WhatsApp below.",
       success_fallback_subtitle:
         "Auto-email could not be completed right now. Please tap below to send your booking directly via WhatsApp or Email.",
       sum_name: "Player:",
@@ -211,7 +211,7 @@
         "कोच को अपनी बुकिंग भेजने के लिए नीचे व्हाट्सएप या ईमेल बटन पर क्लिक करें।",
       success_emailed_title: "निःशुल्क ट्रायल बुक और ईमेल हो गया!",
       success_emailed_subtitle:
-        "आपकी बुकिंग का विवरण सीधे कोच के ईमेल (Solanki1anil@gmail.com) पर भेज दिया गया है। आप चाहें तो नीचे व्हाट्सएप से भी संदेश भेज सकते हैं।",
+        "आपकी बुकिंग का विवरण सीधे कोच के ईमेल (udaan.ttennis@gmail.com) पर भेज दिया गया है। आप चाहें तो नीचे व्हाट्सएप से भी संदेश भेज सकते हैं।",
       success_fallback_subtitle:
         "ऑटो-ईमेल अभी पूरा नहीं हो सका। कृपया नीचे दिए व्हाट्सएप या ईमेल बटन से अपनी बुकिंग सीधे भेजें।",
       sum_name: "खिलाड़ी:",

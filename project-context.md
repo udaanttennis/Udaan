@@ -32,7 +32,7 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 - **Confirmed Club Information:**
   - **Club Name:** उड़ान Table Tennis Club / Udaan Table Tennis Club
   - **Mobile:** `7879469811`
-  - **Email:** `Solanki1anil@gmail.com`
+  - **Email:** `udaan.ttennis@gmail.com`
   - **Address:** `Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh (PIN 466001)` *(overrides `"Face-1"` typo in reference mockup)*
   - **GPS Coordinates:** `23.196911173094072, 77.1057932054133`
   - **Operating Hours & Trial Slots:** `Saturday & Sunday, 11:00 AM to 7:00 PM`
@@ -44,7 +44,7 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 
 - **Training Programs Content:** Detailed program descriptions/batches to be provided later by the owner (extensible placeholder page live at `Source/programs.html`).
 - **Facilities Content:** Detailed facilities list/photos to be provided later by the owner (extensible placeholder page live at `Source/facilities.html`).
-- **Web3Forms Access Key:** Web3Forms integration is implemented in `Source/js/trial-booking.js`; owner needs to replace `YOUR_WEB3FORMS_ACCESS_KEY` with a free key from `web3forms.com` (linked to `Solanki1anil@gmail.com`) to activate automatic email delivery.
+- **Web3Forms Access Key:** Web3Forms integration is implemented in `Source/js/trial-booking.js`; owner needs to replace `YOUR_WEB3FORMS_ACCESS_KEY` with a free key from `web3forms.com` (linked to `udaan.ttennis@gmail.com`) to activate automatic email delivery.
 - **Visual QA in Browser:** Optional live preview & interactive verification in browser when user is ready.
 
 ---
@@ -60,3 +60,4 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 | **2026-12-08** | Updated UI and Technical specifications to enforce strict Mobile-First (`min-width`) responsive architecture, `44px` touch targets, `clamp()` fluid typography, and `16px` zoom-safe form inputs. | `ui-specification.md`, `technical-specification.md`, `project-context.md` |
 | **2026-12-08** | Built complete Mobile-First static homepage (`index.html`), `programs.html` & `facilities.html` placeholders, CSS (`variables.css`, `main.css`, `responsive.css`), JS (`i18n.js`, `trial-booking.js`, `main.js`), and SEO files (`robots.txt`, `sitemap.xml`) in `Source/`. | `Source/*`, `project-context.md` |
 | **2026-12-08** | Implemented Web3Forms automatic email relay with `botcheck` honeypot, loading state, bilingual confirmation/fallback messages, and WhatsApp/`mailto:` backup in `trial-booking.js`, `index.html`, and `i18n.js`. | `Source/index.html`, `Source/js/trial-booking.js`, `Source/js/i18n.js`, `Source/css/main.css`, `project-context.md` |
+| **2026-12-08** | Replaced club email `Solanki1anil@gmail.com` with `udaan.ttennis@gmail.com` across `Source/`, `.agents/Skills/`, `AGENTS.md`, and `project-context.md`. | `Source/*`, `.agents/Skills/*`, `AGENTS.md`, `project-context.md` |

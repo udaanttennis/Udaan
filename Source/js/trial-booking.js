@@ -8,7 +8,7 @@
   "use strict";
 
   var CLUB_WHATSAPP = "917879469811";
-  var CLUB_EMAIL = "Solanki1anil@gmail.com";
+  var CLUB_EMAIL = "udaan.ttennis@gmail.com";
   /* Replace with your public Web3Forms access key from https://web3forms.com */
   var WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
   var WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";

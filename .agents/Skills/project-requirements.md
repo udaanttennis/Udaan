@@ -28,7 +28,7 @@
 | **About Summary** | Udaan Table Tennis Club is a professionally managed academy committed to developing table tennis skills at all levels. We provide structured coaching, modern training facilities, and a supportive environment for beginners, school players and aspiring competitive athletes. |
 | **Core Value Pillars (5 Cards)** | 1. Professional Coaching<br>2. Skill Development<br>3. Tournament Preparation<br>4. All Age Groups<br>5. Safe & Friendly Environment |
 | **Mobile Number** | `7879469811` |
-| **Email Address** | `Solanki1anil@gmail.com` |
+| **Email Address** | `udaan.ttennis@gmail.com` |
 | **Full Postal Address** | Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh (PIN 466001) |
 | **Exact Map Coordinates** | `23.196911173094072, 77.1057932054133` |
 | **Club Timings & Trial Slots** | Saturday & Sunday, `11:00 AM to 7:00 PM` (Weekend sessions) |
@@ -77,7 +77,7 @@
 ### FR-5: Contact Details ("Get in Touch")
 - **FR-5.1:** Display clickable contact actions and operating hours:
   - **Mobile:** `7879469811` linked via `tel:+917879469811` (and optional WhatsApp quick-chat link).
-  - **Email:** `Solanki1anil@gmail.com` linked via `mailto:Solanki1anil@gmail.com`.
+  - **Email:** `udaan.ttennis@gmail.com` linked via `mailto:udaan.ttennis@gmail.com`.
   - **Address:** `Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001` linked to Google Maps directions (`23.196911173094072, 77.1057932054133`).
   - **Club Timings:** `Saturday & Sunday: 11:00 AM – 7:00 PM`.
 
@@ -93,7 +93,7 @@
   - Optional Notes / Parent Name (for junior players)
 - **FR-6.3:** Because there is **no backend or database**, submission must deliver the booking request reliably via one (or a combination) of:
   1. **Primary (Recommended for India/Local Clubs):** Generate a pre-formatted **WhatsApp message** (`https://wa.me/917879469811?text=...`) so the user sends the trial booking directly to the coach's phone with 1 tap, **OR**
-  2. **Silent Email/Webhook Fallback:** Submit asynchronously via AJAX/jQuery to a free static-form endpoint (e.g., Web3Forms / Formspree / Google Apps Script connected to a Google Sheet) that emails `Solanki1anil@gmail.com`, plus a `mailto:` fallback if offline.
+  2. **Silent Email/Webhook Fallback:** Submit asynchronously via AJAX/jQuery to a free static-form endpoint (e.g., Web3Forms / Formspree / Google Apps Script connected to a Google Sheet) that emails `udaan.ttennis@gmail.com`, plus a `mailto:` fallback if offline.
 - **FR-6.4:** Show an immediate on-screen confirmation state with booking summary and club address/phone.
 
 ### FR-7: Google Map & Footer
@@ -137,7 +137,7 @@ Reviewing the user prompt alongside the attached visual mockup reveals several i
 ### Functional & UX Gaps
 6. **How "Book Free Trial" Works Without a Database:**
    - Without a backend or database, a pure HTML form cannot store leads on a server.
-   - *Suggestion:* Combine **Web3Forms / Formspree** (sends booking details directly to `Solanki1anil@gmail.com` via jQuery `$.ajax`) **plus** an optional **"Send via WhatsApp"** button on confirmation so the coach immediately receives the lead on `7879469811`.
+   - *Suggestion:* Combine **Web3Forms / Formspree** (sends booking details directly to `udaan.ttennis@gmail.com` via jQuery `$.ajax`) **plus** an optional **"Send via WhatsApp"** button on confirmation so the coach immediately receives the lead on `7879469811`.
 7. **Hindi (`हिंदी`) Translation Copy — Auto-Derived from English Copy:**
    - Because the `हिंदी | English` toggle is required and the owner requested Hindi text to be derived from the English copy, all headings, paragraphs, 5 cards, timings, navigation items, form labels, and validation messages must be authored cleanly in natural Hindi inside `i18n.js`.
 8. **Navigation Link for "Contact Us" / Mobile Menu:**
