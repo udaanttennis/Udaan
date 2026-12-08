@@ -398,9 +398,11 @@
             <input type="text" id="trialNotes" class="form-control" data-i18n-placeholder="ph_notes" placeholder="Any questions or parent/guardian name">
           </div>
 
+          <input type="checkbox" id="trialBotcheck" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+
           <div class="trial-form-actions">
-            <button type="submit" class="btn-cta">
-              <span data-i18n="btn_confirm_trial">Confirm Free Trial</span>
+            <button type="submit" id="trialSubmitBtn" class="btn-cta">
+              <span id="trialSubmitText" data-i18n="btn_confirm_trial">Confirm Free Trial</span>
               <span aria-hidden="true">→</span>
             </button>
           </div>
@@ -408,8 +410,8 @@
 
         <div id="trialSuccess" class="booking-success" aria-live="polite">
           <div class="success-badge" aria-hidden="true">✓</div>
-          <h3 class="modal-title" style="color: var(--text-heading);" data-i18n="success_title">Trial Request Ready!</h3>
-          <p data-i18n="success_subtitle">
+          <h3 id="successTitle" class="modal-title" style="color: var(--text-heading);" data-i18n="success_title">Trial Request Ready!</h3>
+          <p id="successSubtitle" data-i18n="success_subtitle">
             Please tap below to send your booking details directly to Coach on WhatsApp or Email.
           </p>
 

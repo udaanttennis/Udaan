@@ -1,13 +1,17 @@
 /**
  * Udaan Table Tennis Club — Free Trial Booking (Zero Backend / Zero DB)
  * Enforces Saturday & Sunday (11:00 AM - 7:00 PM) slot selection,
- * validates 10-digit Indian mobile numbers, and builds safe WhatsApp & mailto links.
+ * validates 10-digit Indian mobile numbers, submits automatically via Web3Forms,
+ * and builds safe WhatsApp & mailto fallback links.
  */
 (function () {
   "use strict";
 
   var CLUB_WHATSAPP = "917879469811";
   var CLUB_EMAIL = "Solanki1anil@gmail.com";
+  /* Replace with your public Web3Forms access key from https://web3forms.com */
+  var WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
+  var WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
   function pad2(num) {
     return num < 10 ? "0" + num : String(num);
@@ -53,6 +57,12 @@
     var quickSunBtn = document.getElementById("pickNextSun");
     var whatsappLink = document.getElementById("btnWhatsAppBooking");
     var emailLink = document.getElementById("btnEmailBooking");
+    var submitBtn = document.getElementById("trialSubmitBtn");
+    var submitText = document.getElementById("trialSubmitText");
+    var successTitle = document.getElementById("successTitle");
+    var successSubtitle = document.getElementById("successSubtitle");
+    var botcheckInput = document.getElementById("trialBotcheck");
+    var isSubmitting = false;
 
     var today = new Date();
     today.setHours(0, 0, 0, 0);
@@ -103,6 +113,11 @@
     }
 
     function openModal() {
+      isSubmitting = false;
+      if (submitBtn) submitBtn.disabled = false;
+      if (submitText) {
+        submitText.textContent = window.UdaanI18n.t("btn_confirm_trial");
+      }
       setWeekendChipLabels();
       clearErrors();
       form.style.display = "block";
@@ -175,6 +190,9 @@
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (isSubmitting) return;
+      if (botcheckInput && botcheckInput.checked) return;
+
       clearErrors();
 
       var name = document.getElementById("trialName").value.trim();
@@ -271,8 +289,77 @@
         "&body=" +
         encodeURIComponent(plainMessage);
 
-      form.style.display = "none";
-      successBox.classList.add("is-visible");
+      function showConfirmation(titleKey, subtitleKey) {
+        if (successTitle) {
+          successTitle.setAttribute("data-i18n", titleKey);
+          successTitle.textContent = window.UdaanI18n.t(titleKey);
+        }
+        if (successSubtitle) {
+          successSubtitle.setAttribute("data-i18n", subtitleKey);
+          successSubtitle.textContent = window.UdaanI18n.t(subtitleKey);
+        }
+        form.style.display = "none";
+        successBox.classList.add("is-visible");
+      }
+
+      function setSubmittingState(active) {
+        isSubmitting = active;
+        if (submitBtn) submitBtn.disabled = active;
+        if (submitText) {
+          submitText.textContent = window.UdaanI18n.t(
+            active ? "btn_sending" : "btn_confirm_trial"
+          );
+        }
+      }
+
+      var hasWeb3Key =
+        WEB3FORMS_ACCESS_KEY &&
+        WEB3FORMS_ACCESS_KEY !== "YOUR_WEB3FORMS_ACCESS_KEY";
+
+      if (!hasWeb3Key) {
+        showConfirmation("success_title", "success_subtitle");
+        return;
+      }
+
+      setSubmittingState(true);
+
+      fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: "New Free Trial Booking - " + name,
+          from_name: "Udaan Table Tennis Club Portal",
+          name: name,
+          mobile: mobile,
+          age_group: ageText,
+          skill_level: levelText,
+          preferred_date: dateVal,
+          time_slot: slotVal,
+          notes: notes || "None",
+          botcheck: false
+        })
+      })
+        .then(function (res) {
+          return res.json().then(function (data) {
+            return { ok: res.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          setSubmittingState(false);
+          if (result.ok && result.data && result.data.success) {
+            showConfirmation("success_emailed_title", "success_emailed_subtitle");
+          } else {
+            showConfirmation("success_title", "success_fallback_subtitle");
+          }
+        })
+        .catch(function () {
+          setSubmittingState(false);
+          showConfirmation("success_title", "success_fallback_subtitle");
+        });
     });
 
     document.addEventListener("keydown", function (e) {

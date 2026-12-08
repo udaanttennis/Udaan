@@ -80,6 +80,7 @@
       field_notes: "Notes / Parent Name (Optional)",
       ph_notes: "Any questions or parent/guardian name",
       btn_confirm_trial: "Confirm Free Trial",
+      btn_sending: "Sending...",
 
       err_name: "Please enter the player's full name (at least 2 characters).",
       err_mobile: "Please enter a valid 10-digit Indian mobile number.",
@@ -94,6 +95,11 @@
       success_title: "Trial Request Ready!",
       success_subtitle:
         "Please tap below to send your booking details directly to Coach on WhatsApp or Email.",
+      success_emailed_title: "Free Trial Booked & Emailed!",
+      success_emailed_subtitle:
+        "Your booking details have been emailed directly to Coach (Solanki1anil@gmail.com). You can also send a quick message on WhatsApp below.",
+      success_fallback_subtitle:
+        "Auto-email could not be completed right now. Please tap below to send your booking directly via WhatsApp or Email.",
       sum_name: "Player:",
       sum_mobile: "Mobile:",
       sum_age: "Age Group:",
@@ -188,6 +194,7 @@
       field_notes: "टिप्पणी / अभिभावक का नाम (वैकल्पिक)",
       ph_notes: "कोई प्रश्न या माता-पिता/अभिभावक का नाम",
       btn_confirm_trial: "निःशुल्क ट्रायल कन्फर्म करें",
+      btn_sending: "भेजा जा रहा है...",
 
       err_name: "कृपया खिलाड़ी का पूरा नाम लिखें (कम से कम 2 अक्षर)।",
       err_mobile: "कृपया मान्य 10 अंकों का भारतीय मोबाइल नंबर दर्ज करें।",
@@ -202,6 +209,11 @@
       success_title: "ट्रायल बुकिंग विवरण तैयार है!",
       success_subtitle:
         "कोच को अपनी बुकिंग भेजने के लिए नीचे व्हाट्सएप या ईमेल बटन पर क्लिक करें।",
+      success_emailed_title: "निःशुल्क ट्रायल बुक और ईमेल हो गया!",
+      success_emailed_subtitle:
+        "आपकी बुकिंग का विवरण सीधे कोच के ईमेल (Solanki1anil@gmail.com) पर भेज दिया गया है। आप चाहें तो नीचे व्हाट्सएप से भी संदेश भेज सकते हैं।",
+      success_fallback_subtitle:
+        "ऑटो-ईमेल अभी पूरा नहीं हो सका। कृपया नीचे दिए व्हाट्सएप या ईमेल बटन से अपनी बुकिंग सीधे भेजें।",
       sum_name: "खिलाड़ी:",
       sum_mobile: "मोबाइल:",
       sum_age: "आयु वर्ग:",
