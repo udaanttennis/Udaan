@@ -1,0 +1,1039 @@
+/* ==========================================================================
+   Udaan Table Tennis Club — Mobile-First Base Styles (320px+)
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-body);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--orange-start);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Reusable Orange CTA Button */
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 26px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--orange-start) 0%, var(--orange-end) 100%);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-cta);
+  transition: transform var(--ease-fast), filter var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 24px rgba(242, 92, 5, 0.42);
+}
+
+.btn-cta:active {
+  transform: translateY(0);
+}
+
+.btn-cta--card {
+  border-radius: var(--radius-md);
+  width: 100%;
+  max-width: 300px;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1.5px solid var(--navy-primary);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--navy-primary);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--ease-fast), color var(--ease-fast);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-ice);
+}
+
+/* ==========================================================================
+   Section 1: Curved Top Navigation Header (Mobile-First)
+   ========================================================================== */
+.site-header {
+  position: relative;
+  z-index: 50;
+  background: linear-gradient(95deg, var(--navy-deep) 0%, var(--navy-primary) 55%, var(--navy-mid) 100%);
+  color: var(--white);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 68px;
+  padding: 8px 0;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  flex-shrink: 1;
+}
+
+.brand-logo img {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Language Toggle Pill */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: var(--white);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--navy-deep);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 11px;
+  min-height: 36px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--ease-fast), color var(--ease-fast);
+  white-space: nowrap;
+}
+
+.lang-btn.is-active {
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  color: var(--white);
+}
+
+/* Mobile Hamburger Toggle */
+.nav-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  cursor: pointer;
+}
+
+.nav-toggle__bar {
+  width: 22px;
+  height: 2.5px;
+  background-color: var(--white);
+  border-radius: 2px;
+  transition: transform var(--ease-fast), opacity var(--ease-fast);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(1) {
+  transform: translateY(7.5px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(3) {
+  transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* Mobile Drawer Nav (Hidden until expanded) */
+.main-nav {
+  display: none;
+  background: var(--navy-deep);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 12px 16px 18px;
+}
+
+.main-nav.is-open {
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 500;
+  transition: background-color var(--ease-fast);
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.nav-link.is-active {
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  font-weight: 600;
+}
+
+/* Header Bottom Curve Accent */
+.header-curve {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 18px;
+  margin-bottom: -1px;
+  background: var(--navy-deep);
+  overflow: hidden;
+}
+
+.header-curve svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================================================================
+   Section 2: Hero Banner (Mobile-First)
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: linear-gradient(180deg, #f3f7fc 0%, #e7f0fb 100%);
+  overflow: hidden;
+  padding: 28px 0 46px;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 560px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: clamp(12px, 3vw, 15px);
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--text-heading);
+  margin-bottom: 6px;
+}
+
+.hero-eyebrow::before,
+.hero-eyebrow::after {
+  content: "";
+  width: 34px;
+  height: 2px;
+  background: var(--orange-start);
+  border-radius: 2px;
+}
+
+.hero-title {
+  margin: 0;
+  color: var(--text-heading);
+  line-height: 1.08;
+}
+
+.hero-title__hindi {
+  display: block;
+  font-family: var(--font-devanagari);
+  font-size: clamp(40px, 9vw, 64px);
+  font-weight: 800;
+  font-style: italic;
+}
+
+.hero-title__sub {
+  display: block;
+  font-size: clamp(25px, 5.2vw, 42px);
+  font-weight: 800;
+  font-style: italic;
+  margin-top: 2px;
+}
+
+.hero-tagline {
+  margin: 14px 0 10px;
+  font-size: clamp(14px, 3.3vw, 19px);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text-dark);
+}
+
+.hero-tagline .slash {
+  color: var(--orange-start);
+  margin: 0 4px;
+  font-style: normal;
+}
+
+.hero-subtitle {
+  margin: 0 auto 22px;
+  max-width: 440px;
+  font-size: 15px;
+  color: var(--text-body);
+}
+
+.hero-cta-wrap .btn-cta {
+  width: 100%;
+  max-width: 300px;
+}
+
+.hero-media {
+  width: 100%;
+  max-width: 520px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.hero-media img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Hero Bottom Dual-Tone Wave Divider */
+.hero-wave {
+  position: relative;
+  z-index: 3;
+  margin-top: -1px;
+  background: transparent;
+  line-height: 0;
+}
+
+.hero-wave svg {
+  display: block;
+  width: 100%;
+  height: 36px;
+}
+
+/* ==========================================================================
+   Section 3: About the Academy
+   ========================================================================== */
+.about-section {
+  padding: 28px 0 36px;
+  background: var(--white);
+}
+
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.section-heading {
+  margin: 0 0 14px;
+  font-size: clamp(23px, 4.2vw, 31px);
+  font-weight: 700;
+  color: var(--text-heading);
+  line-height: 1.2;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3.5px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, var(--orange-start), var(--orange-end));
+  border-radius: 3px;
+}
+
+.about-text {
+  margin: 0 0 22px;
+  color: var(--text-body);
+  font-size: 15px;
+}
+
+/* 5 Feature Highlight Cards (Mobile-First 2-col grid) */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px 10px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  transition: transform var(--ease-fast), border-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 122, 0, 0.45);
+  box-shadow: var(--shadow-sm);
+}
+
+.feature-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.feature-card__icon {
+  width: 46px;
+  height: 40px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.feature-card__title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-heading);
+}
+
+/* ==========================================================================
+   Section 4: Get in Touch & Book Free Trial Band
+   ========================================================================== */
+.contact-section {
+  position: relative;
+  padding: 36px 0 42px;
+  background: linear-gradient(180deg, #ffffff 0%, var(--surface-ice) 100%);
+  overflow: hidden;
+}
+
+.contact-watermark {
+  display: none;
+}
+
+.contact-grid {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.contact-list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  color: var(--white);
+  box-shadow: 0 4px 10px rgba(242, 92, 5, 0.25);
+}
+
+.contact-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.contact-detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  min-height: 38px;
+  padding-top: 6px;
+  font-size: 15px;
+}
+
+.contact-label {
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.contact-value {
+  color: var(--text-body);
+  word-break: break-word;
+}
+
+.contact-value:hover {
+  color: var(--orange-end);
+  text-decoration: underline;
+}
+
+.contact-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--border-divider);
+}
+
+.trial-callout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.trial-callout__text {
+  margin: 0;
+  max-width: 380px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.trial-callout__hours {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy-primary);
+  background: rgba(11, 95, 215, 0.08);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+}
+
+/* ==========================================================================
+   Section 5: Curved Footer & Google Map
+   ========================================================================== */
+.footer-wave {
+  position: relative;
+  background: var(--surface-ice);
+  line-height: 0;
+}
+
+.footer-wave svg {
+  display: block;
+  width: 100%;
+  height: 44px;
+}
+
+.site-footer {
+  background: linear-gradient(180deg, var(--navy-deep) 0%, #031b42 100%);
+  color: var(--white);
+  padding: 18px 0 24px;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-logo img {
+  height: 62px;
+  width: auto;
+  margin: 0 auto;
+}
+
+.footer-address {
+  width: 100%;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-club-name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.footer-club-name svg {
+  color: var(--orange-start);
+  flex-shrink: 0;
+}
+
+.footer-address-text,
+.footer-timings-text {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.5;
+}
+
+.footer-timings-text {
+  margin-top: 6px;
+  color: #ffd0a6;
+  font-weight: 500;
+}
+
+.footer-map-card {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  background: #e2e8f0;
+}
+
+.footer-map-card iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-expand-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(6, 35, 86, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--navy-deep);
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: transform var(--ease-fast), background-color var(--ease-fast);
+}
+
+.map-expand-btn:hover {
+  transform: scale(1.05);
+  background: var(--white);
+}
+
+.footer-bottom {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  text-align: center;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ==========================================================================
+   Modals: Book Free Trial & Map Lightbox (Mobile-First)
+   ========================================================================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: rgba(6, 35, 86, 0.74);
+  backdrop-filter: blur(4px);
+}
+
+.modal-backdrop.is-open {
+  display: flex;
+}
+
+.modal-dialog {
+  width: 100%;
+  max-width: 520px;
+  max-height: 92dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 24px 50px rgba(4, 20, 48, 0.45);
+}
+
+.modal-dialog--map {
+  max-width: 920px;
+  height: 82dvh;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(90deg, var(--navy-deep), var(--navy-mid));
+  color: var(--white);
+  border-bottom: 3px solid var(--orange-start);
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.modal-body {
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.modal-body--map {
+  padding: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-body--map iframe {
+  width: 100%;
+  flex: 1;
+  border: 0;
+}
+
+.map-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--surface-ice);
+  border-top: 1px solid var(--border-card);
+}
+
+/* Trial Booking Form Controls (16px font to prevent iOS Safari auto-zoom) */
+.trial-notice {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-ice);
+  border-left: 3px solid var(--orange-start);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--navy-primary);
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.form-control {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border-divider);
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  color: var(--text-dark);
+  background: var(--white);
+  transition: border-color var(--ease-fast);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--blue-wave);
+}
+
+.form-control.is-invalid {
+  border-color: var(--error);
+}
+
+.field-error {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--error);
+  display: none;
+}
+
+.field-error.is-visible {
+  display: block;
+}
+
+/* Quick-pick Saturday / Sunday Chips & Time Slot Pills */
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.pill-choice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1.5px solid var(--border-divider);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--text-heading);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all var(--ease-fast);
+}
+
+.pill-choice.is-selected {
+  border-color: var(--orange-end);
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  color: var(--white);
+}
+
+.trial-form-actions {
+  margin-top: 16px;
+}
+
+.trial-form-actions .btn-cta {
+  width: 100%;
+}
+
+/* Confirmation State */
+.booking-success {
+  display: none;
+  text-align: center;
+}
+
+.booking-success.is-visible {
+  display: block;
+}
+
+.success-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--success-bg);
+  color: var(--success);
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.summary-box {
+  margin: 14px 0 18px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  text-align: left;
+  font-size: 14px;
+}
+
+.summary-box p {
+  margin: 6px 0;
+}
+
+.success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.success-actions .btn-cta,
+.success-actions .btn-secondary {
+  width: 100%;
+}
+
+/* ==========================================================================
+   Subpages Placeholder Styling (Programs & Facilities)
+   ========================================================================== */
+.subpage-hero {
+  padding: 32px 0 36px;
+  background: linear-gradient(180deg, #f3f7fc 0%, #e7f0fb 100%);
+  text-align: center;
+}
+
+.subpage-section {
+  padding: 36px 0 48px;
+}
+
+.placeholder-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 26px 20px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.placeholder-badge {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 122, 0, 0.14);
+  color: var(--orange-end);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Smooth fade during language switch */
+.is-lang-switching [data-i18n] {
+  opacity: 0.75;
+}
