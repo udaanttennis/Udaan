@@ -214,6 +214,9 @@
               <span data-i18n="cta_book_trial">Book Free Trial</span>
               <span aria-hidden="true">→</span>
             </button>
+            <button type="button" class="btn-secondary" data-open-coach data-i18n="cta_apply_coach">
+              Apply for Table Tennis Coach
+            </button>
           </div>
         </div>
 
@@ -409,6 +412,15 @@
           <p class="trial-callout__hours" data-i18n="trial_hours_badge">
             Weekend Trial Slots: Sat &amp; Sun, 11:00 AM – 7:00 PM
           </p>
+
+          <div class="coach-callout-divider" aria-hidden="true"></div>
+
+          <p class="coach-callout__text" data-i18n="coach_callout_text">
+            Passionate about coaching? Apply to join our coaching team at Sehore.
+          </p>
+          <button type="button" class="btn-secondary" data-open-coach data-i18n="cta_apply_coach">
+            Apply for Table Tennis Coach
+          </button>
         </div>
       </div>
     </section>
@@ -639,6 +651,129 @@
               Send via Email
             </a>
             <button type="button" class="btn-secondary" data-close-modal data-i18n="btn_close">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Apply for Table Tennis Coach Modal (Mobile-First, Zero-DB) -->
+  <div id="coachModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="coachModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="coachModalTitle" class="modal-title" data-i18n="modal_coach_title">Apply for Table Tennis Coach</h2>
+        <button type="button" class="modal-close" data-close-coach-modal aria-label="Close modal">×</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="coachForm" novalidate>
+          <p class="trial-notice" data-i18n="modal_coach_notice">
+            Submit your playing &amp; coaching background to join उड़ान Table Tennis Club, Sehore.
+          </p>
+
+          <div class="form-row">
+            <label for="coachName" class="form-label" data-i18n="coach_field_name">Coach Full Name *</label>
+            <input type="text" id="coachName" class="form-control" data-i18n-placeholder="coach_ph_name" placeholder="Enter your full name" required>
+            <p id="errCoachName" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label for="coachMobile" class="form-label" data-i18n="field_mobile">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="coachMobile" class="form-control" inputmode="numeric" maxlength="10" data-i18n-placeholder="ph_mobile" placeholder="10-digit mobile number" required>
+              <p id="errCoachMobile" class="field-error" role="alert"></p>
+            </div>
+
+            <div>
+              <label for="coachEmail" class="form-label" data-i18n="coach_field_email">Email Address *</label>
+              <input type="email" id="coachEmail" class="form-control" data-i18n-placeholder="coach_ph_email" placeholder="Enter your email address" required>
+              <p id="errCoachEmail" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="coachCity" class="form-label" data-i18n="coach_field_city">City / Location *</label>
+            <input type="text" id="coachCity" class="form-control" data-i18n-placeholder="coach_ph_city" placeholder="e.g., Sehore, Bhopal" required>
+            <p id="errCoachCity" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label for="coachExp" class="form-label" data-i18n="coach_field_exp">Coaching / Playing Experience *</label>
+              <select id="coachExp" class="form-control" required>
+                <option value="" data-i18n="opt_select">Select...</option>
+                <option value="under1" data-i18n="opt_exp_u1">Less than 1 Year</option>
+                <option value="1-3" data-i18n="opt_exp_1_3">1 – 3 Years</option>
+                <option value="3-5" data-i18n="opt_exp_3_5">3 – 5 Years</option>
+                <option value="5plus" data-i18n="opt_exp_5p">5+ Years</option>
+              </select>
+              <p id="errCoachExp" class="field-error" role="alert"></p>
+            </div>
+
+            <div>
+              <label for="coachLevel" class="form-label" data-i18n="coach_field_level">Highest Playing / Coaching Level *</label>
+              <select id="coachLevel" class="form-control" required>
+                <option value="" data-i18n="opt_select">Select...</option>
+                <option value="district" data-i18n="opt_coach_district">District Level</option>
+                <option value="state" data-i18n="opt_coach_state">State Level</option>
+                <option value="national" data-i18n="opt_coach_national">National / University Level</option>
+                <option value="certified" data-i18n="opt_coach_certified">NIS / Certified Coach</option>
+              </select>
+              <p id="errCoachLevel" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <span class="form-label" data-i18n="coach_field_avail">Preferred Availability *</span>
+            <input type="hidden" id="coachAvailability" value="">
+            <div class="slot-grid slot-grid--3">
+              <button type="button" class="pill-choice" data-avail="avail_weekend" data-i18n="avail_weekend" aria-pressed="false">Weekends (Sat &amp; Sun)</button>
+              <button type="button" class="pill-choice" data-avail="avail_weekday" data-i18n="avail_weekday" aria-pressed="false">Weekdays</button>
+              <button type="button" class="pill-choice" data-avail="avail_flexible" data-i18n="avail_flexible" aria-pressed="false">Flexible / Both</button>
+            </div>
+            <p id="errCoachAvail" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="coachBio" class="form-label" data-i18n="coach_field_bio">Certifications / Achievements / Bio (Optional)</label>
+            <textarea id="coachBio" class="form-control form-control--textarea" data-i18n-placeholder="coach_ph_bio" placeholder="Briefly mention your coaching certifications, tournaments, or training focus"></textarea>
+          </div>
+
+          <input type="checkbox" id="coachBotcheck" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="trial-form-actions">
+            <button type="submit" id="coachSubmitBtn" class="btn-cta">
+              <span id="coachSubmitText" data-i18n="btn_submit_coach">Submit Coach Application</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="coachSuccess" class="booking-success" aria-live="polite">
+          <div class="success-badge" aria-hidden="true">✓</div>
+          <h3 id="coachSuccessTitle" class="modal-title" style="color: var(--text-heading);" data-i18n="coach_success_title">Coach Application Ready!</h3>
+          <p id="coachSuccessSubtitle" data-i18n="coach_success_subtitle">
+            Please tap below to send your coach application directly on WhatsApp or Email.
+          </p>
+
+          <div class="summary-box">
+            <p><strong data-i18n="coach_sum_name">Applicant:</strong> <span id="coachSumName"></span></p>
+            <p><strong data-i18n="coach_sum_mobile">Mobile:</strong> <span id="coachSumMobile"></span></p>
+            <p><strong data-i18n="coach_sum_email">Email:</strong> <span id="coachSumEmail"></span></p>
+            <p><strong data-i18n="coach_sum_city">City:</strong> <span id="coachSumCity"></span></p>
+            <p><strong data-i18n="coach_sum_exp">Experience:</strong> <span id="coachSumExp"></span></p>
+            <p><strong data-i18n="coach_sum_level">Level:</strong> <span id="coachSumLevel"></span></p>
+            <p><strong data-i18n="coach_sum_avail">Availability:</strong> <span id="coachSumAvail"></span></p>
+          </div>
+
+          <div class="success-actions">
+            <a id="btnWhatsAppCoach" href="#" target="_blank" rel="noopener noreferrer" class="btn-cta" data-i18n="btn_send_coach_whatsapp">
+              Send Application on WhatsApp
+            </a>
+            <a id="btnEmailCoach" href="#" class="btn-secondary" data-i18n="btn_send_email">
+              Send via Email
+            </a>
+            <button type="button" class="btn-secondary" data-close-coach-modal data-i18n="btn_close">Close</button>
           </div>
         </div>
       </div>

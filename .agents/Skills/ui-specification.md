@@ -122,7 +122,12 @@ Because the reference image shows two `Book Free Trial` triggers without showing
   - Skill Level (`select`: Beginner, Intermediate, Competitive)
   - Preferred Date (`input[type="date"]` — Saturday & Sunday only, with large `44px` quick-select chips for upcoming Sat/Sun) & Preferred Slot (`11:00 AM – 1:00 PM`, `1:00 PM – 3:00 PM`, `3:00 PM – 5:00 PM`, `5:00 PM – 7:00 PM` 2×2 pill selector on mobile, 4-up/2×2 on desktop)
 - **Submit Button:** Full-width orange gradient pill (`Confirm Free Trial →`, `min-height: 48px`).
-- **Confirmation State:** Green checkmark badge, summary of entered details, and stacked/side-by-side quick action buttons (**"Send Details on WhatsApp"** + **"Close"**).
+- **Confirmation State:** Green checkmark badge, summary of entered details, and stacked/side-by-side quick action buttons (**"Send Booking on WhatsApp"** + **"Send via Email"** + **"Close"**).
+
+### Apply for Table Tennis Coach Modal UI (`#coachModal`)
+- Follows the exact same Mobile-First modal shell (`rgba(6,35,86,0.74)` backdrop, `max-width: 520px`, `92dvh` scrollable body, navy header with orange bottom border, `16px` zoom-safe fields, `44px+` tap targets).
+- **Triggers:** Secondary `Apply for Table Tennis Coach` pill in Hero, Get-in-Touch callout divider, and About/Contact subpages (`#apply-coach`).
+- **Fields:** Full Name, Mobile (`10` digits), Email, City, Experience (`select`), Highest Level (`select`), Preferred Availability (`3-pill` responsive grid), and optional Bio/Certifications (`textarea`), followed by XSS-safe summary & WhatsApp/Email actions.
 
 ---
 

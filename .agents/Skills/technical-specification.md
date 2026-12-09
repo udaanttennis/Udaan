@@ -122,23 +122,18 @@ Source/
   3. Iterate `[data-i18n]` elements with jQuery (`$('[data-i18n]').each(...)`) and swap `.text()` / `.attr('placeholder')`.
   4. Save preference in `localStorage.setItem('udaan_lang', lang)` and restore on page load.
 
-### 4.2 Free Trial Booking Without Backend or Database
-Because there is no server or database, `js/trial-booking.js` will implement a **dual client-side delivery strategy**:
+### 4.2 Free Trial Booking & Coach Application Without Backend or Database
+Because there is no server or database, `js/trial-booking.js` implements a shared **dual client-side delivery strategy** for both the **Student Free Trial Modal** (`#trialModal`) and **Table Tennis Coach Application Modal** (`#coachModal`):
 
-1. **Form Validation (jQuery / JS):**
-   - Name: non-empty, min 2 characters.
+1. **Form Validation (Vanilla JS):**
+   - Shared validation, error display, pill selection, and modal lifecycle helpers (`#book-trial` and `#apply-coach` URL hash deep-link support).
    - Mobile Number: regex `/^[6-9]\d{9}$/` (valid 10-digit Indian mobile number).
-   - Age Group & Experience Level: required select values.
-   - Preferred Date: `min` attribute dynamically set to today (`YYYY-MM-DD`); JS validation checks `day === 0 || day === 6` (**Saturday or Sunday only**) and shows a clear bilingual error if a weekday is selected. Also offer quick-pick buttons for the **Next Upcoming Saturday** and **Next Upcoming Sunday**.
-   - Session Slot: Time slots within **11:00 AM – 7:00 PM** (`11:00 AM – 1:00 PM`, `1:00 PM – 3:00 PM`, `3:00 PM – 5:00 PM`, `5:00 PM – 7:00 PM`).
+   - Free Trial Date: `min` attribute set to today (`YYYY-MM-DD`); checks `day === 0 || day === 6` (**Saturday or Sunday only**) plus quick-pick buttons for Next Saturday / Next Sunday and `11:00 AM – 7:00 PM` slots.
+   - Coach Application: validates Full Name, Mobile, Email, City, Experience, Playing/Coaching Level, and Availability.
 2. **Delivery Option A — Static Email Relay (Recommended Primary):**
-   - Post form data via `$.ajax()` (`POST`, JSON) to a zero-backend email relay such as **Web3Forms** (`https://api.web3forms.com/submit` using a public access key tied to `udaan.ttennis@gmail.com`) or **Formspree**.
-   - Includes a hidden honeypot checkbox/input (`botcheck`) to block automated bots without CAPTCHA friction.
-3. **Delivery Option B — Zero-Account WhatsApp Click-to-Chat (Guaranteed Offline/Zero-Service Fallback):**
-   - Build a pre-filled WhatsApp URL:
-     `https://wa.me/917879469811?text=Hello%20Udaan%20Table%20Tennis%20Club...`
-   - After validation (or alongside email submission), present a one-click **"Confirm on WhatsApp"** action and an on-screen booking summary card.
-   - Also provide a `mailto:udaan.ttennis@gmail.com?subject=...&body=...` fallback link if the AJAX request fails or the user lacks WhatsApp.
+   - Post JSON data via `fetch()` (`POST`) to **Web3Forms** (`https://api.web3forms.com/submit` using the public access key tied to `udaan.ttennis@gmail.com`) with a hidden honeypot (`botcheck`).
+3. **Delivery Option B — Zero-Account WhatsApp Click-to-Chat & `mailto:` Fallback:**
+   - Generates pre-formatted WhatsApp deep links (`https://wa.me/917879469811?text=...`) and `mailto:udaan.ttennis@gmail.com` links alongside an XSS-safe (`textContent`) confirmation summary card.
 
 ### 4.3 Google Map & Fullscreen Preview
 - **Exact Club Coordinates:** `23.196911173094072, 77.1057932054133` (**Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001**).

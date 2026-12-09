@@ -24,7 +24,7 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 
 ## 2. Current Project Status Snapshot
 
-- **Current Phase:** Mobile-First homepage (`index.html`), extensible subpage placeholders (`programs.html`, `facilities.html`), styles, bilingual EN/HI switcher, no-DB weekend trial booking modal, Google Map lightbox, and SEO files implemented inside `Source/`.
+- **Current Phase:** Mobile-First homepage (`index.html`), SEO directory pages (`/training-programs/`, `/facilities/`, `/about/`, `/contact/`), bilingual EN/HI switcher, Student Free Trial & Table Tennis Coach Application modals (Web3Forms + WhatsApp/`mailto:`), Google Map lightbox, and Local SEO schema/playbooks implemented inside `Source/` and `Documents/`.
 - **Architecture Constraints:**
   - Public informational & trial-booking website only (no login/admin).
   - **Tech Stack:** Pure HTML5, CSS3, Vanilla JavaScript / jQuery only.
@@ -64,3 +64,4 @@ All project requirements, technical stack rules, and UI specifications **MUST al
 | **2026-12-08** | Implemented Web3Forms automatic email relay with `botcheck` honeypot, loading state, bilingual confirmation/fallback messages, and WhatsApp/`mailto:` backup in `trial-booking.js`, `index.html`, and `i18n.js`. | `Source/index.html`, `Source/js/trial-booking.js`, `Source/js/i18n.js`, `Source/css/main.css`, `project-context.md` |
 | **2026-12-08** | Replaced club email `Solanki1anil@gmail.com` with `udaan.ttennis@gmail.com` across `Source/`, `.agents/Skills/`, `AGENTS.md`, and `project-context.md`. | `Source/*`, `.agents/Skills/*`, `AGENTS.md`, `project-context.md` |
 | **2026-12-08** | Implemented full Local & Technical SEO strategy: On-Page H1/H2/FAQ sections, `/training-programs/`, `/facilities/`, `/about/`, `/contact/` pages, SportsActivityLocation/Organization/WebSite/BreadcrumbList/FAQPage JSON-LD, Open Graph/Twitter/favicon, `sitemap.xml`, `robots.txt`, and `Documents/SEO-Strategy-and-Checklists.md`. | `Source/*`, `Documents/SEO-Strategy-and-Checklists.md`, `technical-specification.md`, `project-context.md` |
+| **2026-12-09** | Added bilingual **Apply for Table Tennis Coach** modal (`#coachModal`), Hero/Contact/About/Contact-page CTAs (`#apply-coach`), and refactored shared Web3Forms + WhatsApp/`mailto:` submission helpers in `Source/js/trial-booking.js`. | `Source/index.html`, `Source/about/index.html`, `Source/contact/index.html`, `Source/css/*`, `Source/js/i18n.js`, `Source/js/trial-booking.js`, `.agents/Skills/*`, `project-context.md` |

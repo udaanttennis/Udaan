@@ -96,7 +96,20 @@
   2. **Silent Email/Webhook Fallback:** Submit asynchronously via AJAX/jQuery to a free static-form endpoint (e.g., Web3Forms / Formspree / Google Apps Script connected to a Google Sheet) that emails `udaan.ttennis@gmail.com`, plus a `mailto:` fallback if offline.
 - **FR-6.4:** Show an immediate on-screen confirmation state with booking summary and club address/phone.
 
-### FR-7: Google Map & Footer
+### FR-7: Apply for Table Tennis Coach (Database-Free Workflow)
+- **FR-7.1:** Provide an **`Apply for Table Tennis Coach`** CTA (secondary CTA in Hero, Get-in-Touch callout, About, and Contact pages) that opens the Coach Application modal (`#coachModal`) or navigates to `index.html#apply-coach`.
+- **FR-7.2:** Collect applicant details with client-side validation:
+  - Coach Full Name (required, min 2 characters)
+  - Mobile / WhatsApp Number (required, 10-digit Indian phone validation)
+  - Email Address (required, valid email format)
+  - City / Location (required)
+  - Coaching / Playing Experience (`< 1 Year`, `1 – 3 Years`, `3 – 5 Years`, `5+ Years`)
+  - Highest Playing / Coaching Level (`District`, `State`, `National / University`, `NIS / Certified Coach`)
+  - Preferred Availability (`Weekends (Sat & Sun)`, `Weekdays`, `Flexible / Both`)
+  - Optional Certifications / Achievements / Bio
+- **FR-7.3:** Deliver applications without a database using the same Web3Forms AJAX email relay (`udaan.ttennis@gmail.com`) + `botcheck` honeypot + XSS-safe confirmation summary (`textContent`) + WhatsApp (`7879469811`) & `mailto:` fallback links.
+
+### FR-8: Google Map & Footer
 - **FR-7.1:** Embed an interactive **Google Maps** widget in the footer (and/or Contact section) pinned directly to coordinates `23.196911173094072, 77.1057932054133` (**Udaan Table Tennis Club, Anjani Dham Phase-1, Sherpur, Sehore, Madhya Pradesh – 466001**).
 - **FR-7.2:** Support the **fullscreen / expand map** icon button (`[ ]`) shown in the top-right of the map card (either toggling an enlarged map modal or opening Google Maps in a new tab).
 - **FR-7.3:** Repeat the club logo, full address, and weekend operating hours in the footer for quick reference.

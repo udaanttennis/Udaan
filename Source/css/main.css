@@ -383,7 +383,15 @@ textarea {
   color: var(--text-body);
 }
 
-.hero-cta-wrap .btn-cta {
+.hero-cta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-cta-wrap .btn-cta,
+.hero-cta-wrap .btn-secondary {
   width: 100%;
   max-width: 300px;
 }
@@ -622,6 +630,21 @@ textarea {
   background: rgba(11, 95, 215, 0.08);
   padding: 6px 14px;
   border-radius: var(--radius-pill);
+}
+
+.coach-callout-divider {
+  width: 100%;
+  max-width: 280px;
+  height: 1px;
+  margin: 4px 0;
+  background: var(--border-divider);
+}
+
+.coach-callout__text {
+  margin: 0;
+  max-width: 360px;
+  font-size: 13.5px;
+  color: var(--text-muted);
 }
 
 /* ==========================================================================
@@ -890,6 +913,11 @@ textarea {
   transition: border-color var(--ease-fast);
 }
 
+.form-control--textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
 .form-control:focus {
   outline: none;
   border-color: var(--blue-wave);
@@ -923,6 +951,10 @@ textarea {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 8px;
+}
+
+.slot-grid--3 {
+  grid-template-columns: 1fr;
 }
 
 .pill-choice {

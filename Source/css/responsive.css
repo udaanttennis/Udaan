@@ -20,6 +20,10 @@
   .success-actions {
     flex-direction: row;
   }
+
+  .slot-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 /* Tablet (768px+) */
@@ -51,8 +55,16 @@
     margin: 0 0 24px;
   }
 
-  .hero-cta-wrap .btn-cta {
+  .hero-cta-wrap {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .hero-cta-wrap .btn-cta,
+  .hero-cta-wrap .btn-secondary {
     width: auto;
+    max-width: none;
   }
 
   .hero-media {
